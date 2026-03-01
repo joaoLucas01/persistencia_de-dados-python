@@ -33,7 +33,7 @@ with open('dados.csv', newline='') as f:
 dados = {
     'nome': 'Ana',
     'idade': 32,
-    'altura': '1.65'
+    'altura': 1.65
     }
 
 #cria arquivo json
